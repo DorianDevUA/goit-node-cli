@@ -1,0 +1,30 @@
+{
+  "name": "goit-node-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "list": "node src/index.js -a list",
+    "get": "node src/index.js -a get -i 05olLMgyVQdWRwgKfg5J6",
+    "add": "node src/index.js -a add -n Mango -e mango@gmail.com -p 322-22-22",
+    "remove": "node src/index.js -a remove -i qdggE76Jtbfd9eWJHrssH"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DorianDevUA/goit-node-cli.git"
+  },
+  "keywords": [],
+  "author": "Dorian Devua <dorian.devua@gmail.com>",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DorianDevUA/goit-node-cli/issues"
+  },
+  "homepage": "https://github.com/DorianDevUA/goit-node-cli#readme",
+  "dependencies": {
+    "commander": "^15.0.0",
+    "nanoid": "^6.0.1"
+  }
+}
